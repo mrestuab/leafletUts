@@ -1,5 +1,5 @@
 // Konfigurasi API
-const API_URL = 'http://localhost:5000/api/locations';
+const API_URL = 'https://backend-leaftet-uts-yrqo.vercel.app/api/locations';
 
 // Inisialisasi Map
 let map;
